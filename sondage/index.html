@@ -1,0 +1,260 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bruz Pétanque · Inscription 2027</title><style>
+:root{--bleu:#215a8a;--nuit:#13284a;--ciel:#bfdcf2;--clair:#e8f2fb;--trait:#cfd8df;--vert:#1E7A46;--rouge:#c0392b}
+*{box-sizing:border-box}body{margin:0;font-family:Roboto,Arial,sans-serif;background:#eef2f5;color:var(--nuit);font-size:18px}
+.essai{background:var(--rouge);color:#fff;text-align:center;font:700 13px Arial;padding:4px}
+header{background:var(--ciel);padding:14px 0 8px;position:sticky;top:0;z-index:10;box-shadow:0 2px 6px rgba(20,40,60,.12)}header .col.suivi{display:block}.suivi .prog{margin:10px 0 4px}.suivi .prog i{background:#fff}.suivi .prog i.on{background:var(--bleu)}.col{max-width:640px;margin:0 auto;padding:0 18px}
+header .col{display:flex;gap:14px;align-items:center}header img{width:52px;height:52px;border-radius:10px}
+header small{color:var(--bleu);font-weight:700;font-size:13px;display:block}header b{font-size:21px}
+.prog{display:flex;gap:6px;margin:18px 0 6px}.prog i{flex:1;height:7px;border-radius:4px;background:var(--trait)}.prog i.on{background:var(--bleu)}
+.et{font-size:14px;color:var(--bleu);font-weight:700}
+h2{font-size:24px;margin:10px 0 16px;line-height:1.25}
+.ch{display:flex;gap:14px;align-items:center;background:#fff;border:2px solid var(--trait);border-radius:12px;padding:14px 16px;margin:0 0 11px;cursor:pointer;user-select:none}
+.ch input{width:24px;height:24px;accent-color:var(--bleu);flex:none;margin:0}
+.ch:has(input:checked){border-color:var(--bleu);background:var(--clair)}
+.ch small{display:block;color:#555;font-size:15px}.prix{margin-left:auto;font-weight:800}
+label.l,p.l{display:block;font-size:15px;font-weight:700;margin:12px 0 4px;color:#355}
+
+.sx{display:flex;gap:10px}.sx .ch{flex:1;margin:0}
+input.t,select.t{width:100%;font-size:18px;padding:11px 12px;border:1.5px solid #b8c6d0;border-radius:10px;background:#fff;font-family:inherit}
+input.t:focus,select.t:focus{outline:3px solid #9cc7e6;border-color:var(--bleu)}
+.pied{display:flex;gap:12px;margin:22px 0 30px}
+button{font:inherit;font-weight:800;font-size:18px;border-radius:12px;padding:14px 20px;cursor:pointer;border:2px solid var(--bleu);background:#fff;color:var(--bleu);flex:1}
+button.p{background:var(--bleu);color:#fff}button:disabled{opacity:.4;cursor:not-allowed}
+.exact{display:flex;gap:12px;align-items:flex-start;margin:18px 0 0;padding:14px;border:2px solid var(--bleu);border-radius:12px;background:#eef5fc;font-weight:600;cursor:pointer;line-height:1.4}.exact input{width:24px;height:24px;flex:none;margin:0}button.v{background:var(--vert);border-color:var(--vert);color:#fff}
+.sec{font-weight:800;font-size:18px;margin:18px 0 6px}
+.d{display:flex;gap:12px;align-items:center;padding:10px 4px;border-bottom:1px solid #dde3e8;cursor:pointer}
+.d input{width:22px;height:22px;accent-color:var(--rouge);margin:0}
+.d:has(input:checked){color:var(--rouge);font-weight:700}
+.d .abs{margin-left:auto;font-size:15px;font-weight:800;color:var(--rouge);display:none}.d:has(input:checked) .abs{display:inline}
+.d:has(input:checked){background:#fdecea;border-radius:8px}
+.rec div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #dde3e8}.rec div span:first-child{color:#555}.rec b{text-align:right}
+.msg{color:var(--rouge);font-weight:700;margin:10px 0 0;min-height:1em}
+.note{font-size:15px;color:#666}
+.fin{text-align:center;padding:40px 0}.fin .ok{font-size:60px}
+.cadre{display:flex;gap:14px;align-items:center;background:#fff7e0;border:2px solid #e0a800;border-radius:14px;padding:12px 14px;line-height:1.45;margin:0 0 10px}
+.cadre .illu{width:92px;flex:none}
+.slogan{font-size:20px;font-weight:900;color:#c0392b;margin-bottom:4px}
+@media(max-width:480px){.cadre .illu{width:64px}}
+.info{display:flex;gap:12px;background:#e8f2fb;border:2px solid #9cc7e6;border-radius:12px;padding:12px 14px;margin:16px 0 0;line-height:1.45}.info .ico{font-size:30px}.info ul{margin:6px 0 0;padding-left:20px}
+.rec div.total{background:#1E7A46;color:#fff;border-radius:12px;padding:14px 16px;margin-bottom:8px;font-size:20px;border:0}.rec div.total span:first-child{color:#fff;font-weight:700}
+.rdv{display:flex;gap:12px;align-items:center;background:#fff7e0;border:3px solid #e0a800;border-radius:14px;padding:14px 16px;margin:14px 0 0;font-size:20px;line-height:1.5}.rdv .ico{font-size:34px}
+.fete{display:flex;gap:14px;align-items:center;background:#fdeef3;border:2px solid #e48aa9;border-radius:14px;padding:12px 14px;line-height:1.45}.fete .illu{width:100px;flex:none}.slogan2{font-size:20px;font-weight:900;color:#c2296f;margin-bottom:4px}@media(max-width:480px){.fete .illu{width:66px}}
+.nouveau{background:#fdecea;border:2px solid #c0392b;border-radius:12px;padding:10px 14px;margin:6px 0 4px;line-height:1.45}
+[hidden]{display:none!important}
+</style></head><body>
+<header><div class="col"><img id="logo" src="" alt="" hidden><div><small id="entete">INSCRIPTION</small><b id="titre">Chargement…</b></div></div>
+<div class="col suivi"><div class="prog" id="prog"></div><div class="et" id="et"></div></div></header>
+<main class="col"><p id="charge" class="note" style="margin-top:30px">Chargement de votre fiche…</p><div id="probleme" class="nouveau" style="margin-top:30px" hidden></div><div id="tout" hidden>
+
+<section data-e="1"><div id="dejaRepondu" class="info" hidden></div><h2>Voulez-vous vous réinscrire au club <span id="nomClub">Bruz Pétanque</span> pour <span class="an">2027</span> ?</h2>
+<label class="ch"><input type="radio" name="f" value="adherent"><span><b>Oui, adhérent</b><small>carte de membre, sans licence</small></span><span class="prix">30 €</span></label>
+<label class="ch"><input type="radio" name="f" value="licence"><span><b>Oui, licencié à Bruz</b><small>licence prise au club</small></span><span class="prix">44 €</span></label>
+<label class="ch"><input type="radio" name="f" value="ailleurs"><span><b>Oui, adhérent</b><small>mais licencié dans un autre club</small></span><span class="prix">50 €</span></label>
+<label class="ch"><input type="radio" name="f" value="non"><span><b>Non, je ne me réinscris pas</b></span></label>
+<div class="info"><div class="ico">💶</div><div><b>Paiement</b><br>
+Les paiements se feront au club :
+<ul><li><b>vendredi 4 décembre</b> à partir de <b>14h</b></li><li>ou <b>samedi 19 décembre</b> à partir de <b>14h</b></li></ul>
+🪪 Venez avec votre <b>carte d'identité</b>.<br>Règlement <b>par chèque ou en espèces</b>.</div></div></section>
+
+<section data-e="2"><h2>Vos informations</h2><p class="note">Merci de vérifier ces informations et de les valider. Corrigez ce qui a changé.</p>
+<label class="l" for="nom">Nom</label><input class="t" id="nom">
+<label class="l" for="prenom">Prénom</label><input class="t" id="prenom">
+<label class="l" for="naiss">Date de naissance</label><input class="t" id="naiss" type="date">
+<p class="l">Vous êtes</p><div class="sx"><label class="ch"><input type="radio" name="sx" value="H"><span><b>Un homme</b></span></label><label class="ch"><input type="radio" name="sx" value="F"><span><b>Une femme</b></span></label></div>
+<label class="l" for="tel">Téléphone</label><input class="t" id="tel" type="tel">
+<label class="l" for="mail">E-mail</label><input class="t" id="mail" type="email">
+<label class="l" for="adr">Adresse</label><input class="t" id="adr" autocomplete="street-address">
+<label class="l" for="cp">Code postal</label><input class="t" id="cp" inputmode="numeric" maxlength="5" autocomplete="postal-code">
+<label class="l" for="ville">Ville</label><input class="t" id="ville" autocomplete="address-level2">
+<label class="exact"><input type="checkbox" id="exact"><span>J’ai vérifié ces informations : elles sont exactes.</span></label></section>
+
+<section data-e="lic"><h2>Votre licence</h2><p class="note">Merci de vérifier ces informations et de les valider.</p>
+<label class="l" for="lic">Numéro de licence</label><input class="t" id="lic" inputmode="numeric">
+<div class="nouveau">🆕 <b>Nouveauté cette année :</b> en plus de la date de naissance, la fédération demande votre <b>lieu de naissance</b>. <b>Information obligatoire.</b></div>
+<input type="hidden" id="lieu">
+<label class="l" for="lieuV">Ville de naissance <span style="color:#c0392b">(obligatoire)</span></label><input class="t" id="lieuV">
+<label class="l" for="lieuP">Pays de naissance</label><input class="t" id="lieuP" value="France">
+<div id="zDep"><label class="l" for="lieuD">Département de naissance <span style="color:#c0392b">(obligatoire)</span></label><select class="t" id="lieuD"><option value="">Choisissez…</option></select></div>
+<div id="zClub"><label class="l" for="club">Nom de votre club de licence</label><input class="t" id="club" placeholder="Ex. : Boule d'Or Rennes"></div>
+<p class="note" id="licNote" style="margin-top:12px">Premier licencié ? Laissez le numéro vide : le club s'en occupe.</p></section>
+
+<section data-e="3"><h2>Les apéros anniversaires 🎂</h2>
+<div class="fete"><svg class="illu" viewBox="0 0 130 110" aria-hidden="true">
+<g transform="rotate(-14 40 60)"><path d="M24 22h30l-4 34a11 11 0 0 1-22 0z" fill="#fff" stroke="#13284a" stroke-width="4"/><path d="M27 36h24l-2.4 20a9 9 0 0 1-19 0z" fill="#e0a800"/><path d="M39 67v22M29 90h20" stroke="#13284a" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="rotate(14 90 60)"><path d="M76 22h30l-4 34a11 11 0 0 1-22 0z" fill="#fff" stroke="#13284a" stroke-width="4"/><path d="M79 36h24l-2.4 20a9 9 0 0 1-19 0z" fill="#c0392b"/><path d="M91 67v22M81 90h20" stroke="#13284a" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M65 6v10M55 10l4 7M75 10l-4 7" stroke="#e0a800" stroke-width="4" stroke-linecap="round"/>
+<circle cx="12" cy="18" r="4" fill="#215a8a"/><circle cx="120" cy="16" r="4" fill="#1E7A46"/><circle cx="118" cy="98" r="3.5" fill="#e0a800"/><circle cx="10" cy="96" r="3.5" fill="#c0392b"/>
+</svg><div><div class="slogan2">On trinque ensemble ! 🥂</div>Après les concours internes, on fête les anniversaires du mois autour d'un <b>petit apéro convivial</b>. Votre participation de <b>10 € pour toute la saison</b> permet de régaler tout le monde… et vous aussi le jour de votre anniversaire !</div></div>
+<h2 style="font-size:21px;margin-top:18px">Participez-vous à 10 € pour les anniversaires ?</h2>
+<label class="ch"><input type="radio" name="a" value="oui"><span><b>Oui</b></span><span class="prix">10 €</span></label>
+<label class="ch"><input type="radio" name="a" value="non"><span><b>Non</b></span></label></section>
+
+<section data-e="4"><h2>Quelles équipes vous intéressent ?</h2><p class="note">Plusieurs choix possibles.</p><div id="equipes"></div></section>
+
+<section data-e="5"><h2>Vos absences</h2><div class="cadre"><svg class="illu" viewBox="0 0 120 110" aria-hidden="true">
+<rect x="10" y="14" width="78" height="80" rx="10" fill="#fff" stroke="#13284a" stroke-width="4"/>
+<path d="M10 24a10 10 0 0 1 10-10h58a10 10 0 0 1 10 10v12H10z" fill="#c0392b" stroke="#13284a" stroke-width="4"/>
+<rect x="26" y="5" width="7" height="18" rx="3.5" fill="#13284a"/><rect x="65" y="5" width="7" height="18" rx="3.5" fill="#13284a"/>
+<circle cx="37" cy="58" r="4.5" fill="#13284a"/><circle cx="61" cy="58" r="4.5" fill="#13284a"/>
+<path d="M36 72q13 11 26 0" fill="none" stroke="#13284a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="96" cy="86" r="16" fill="#9aa7b3" stroke="#13284a" stroke-width="4"/>
+<path d="M84 80q12 6 24 0M84 92q12-6 24 0" fill="none" stroke="#13284a" stroke-width="2.5"/>
+<circle cx="113" cy="62" r="5" fill="#e0a800" stroke="#13284a" stroke-width="3"/>
+</svg><div><div class="slogan">On s’organise ensemble ! 💪</div><b>Vos coéquipiers comptent sur vous.</b> Merci d'anticiper au maximum : cochez dès aujourd'hui vos absences connues, et prévenez votre capitaine le plus tôt possible en cas de changement. Une absence de dernière minute met toute l'équipe en difficulté.</div></div><p class="note">Cochez les dates où vous serez <b>absent</b>.</p><div id="absences"></div></section>
+
+<section data-e="6"><h2>Vérifiez et envoyez</h2><div class="rec" id="rec"></div>
+<div class="rdv" id="rdv"><div class="ico">💶</div><div>Paiement au club :<br><b>vendredi 4 décembre</b> à partir de <b>14h</b><br>ou <b>samedi 19 décembre</b> à partir de <b>14h</b><br>🪪 Venez avec votre <b>carte d'identité</b>.<br>Règlement <b>par chèque ou en espèces</b>.</div></div>
+<p class="note" style="margin-top:14px">Vous pourrez rouvrir ce lien pour changer vos réponses.</p></section>
+
+<section data-e="valide"><div class="info"><div class="ico">🔒</div><div id="valideTexte"></div></div><div class="rec" id="valideRec" style="margin-top:14px"></div></section>
+
+<section data-e="fin" class="fin"><div class="ok">✅</div><h2 id="finTitre">Merci, vos réponses sont bien enregistrées.</h2>
+<div class="rdv" id="rdvFin"><div class="ico">💶</div><div>Paiement au club :<br><b>vendredi 4 décembre</b> à partir de <b>14h</b><br>ou <b>samedi 19 décembre</b> à partir de <b>14h</b><br>🪪 Venez avec votre <b>carte d'identité</b>.<br>Règlement <b>par chèque ou en espèces</b>.</div></div><p class="note">Vous pouvez rouvrir ce lien à tout moment pour changer vos réponses.</p></section>
+
+<p class="msg" id="msg"></p>
+<div class="pied" id="pied"><button id="retour">‹ Retour</button><button class="p" id="suivant">Suivant ›</button></div>
+</div></main>
+<script src="/admin/supabase.js"></script>
+<script src="/sondage-equipes.js"></script>
+<script>
+var SUPABASE_URL='https://zaguyaehtpbayzadbpjn.supabase.co',SUPABASE_CLE='sb_publishable_F__83h0YqfeXxxvaklkeeQ_9wAXXVWs';
+// Les équipes, les dates du comité et le lien équipe -> compétitions : liste commune avec l'admin (/sondage-equipes.js).
+var EQUIPES=SondageEquipes.EQUIPES,COMPET=SondageEquipes.COMPET,LIEN=SondageEquipes.LIEN;
+var e=function(id){return document.getElementById(id)};
+// Numéro de licence sur 8 chiffres : « 3512039 » devient « 03512039 ».
+var lic8=function(n){var x=String(n||'').replace(/\s/g,'');return/^\d{1,7}$/.test(x)?('00000000'+x).slice(-8):x};
+var val=function(n){var x=document.querySelector('input[name="'+n+'"]:checked');return x?x.value:''};
+// Lieu de naissance : ville, département (en France) et pays ; gardé aussi en un seul texte, « Rennes (35) » ou « Casablanca, Maroc ».
+var DEPS="01 Ain|02 Aisne|03 Allier|04 Alpes-de-Haute-Provence|05 Hautes-Alpes|06 Alpes-Maritimes|07 Ardèche|08 Ardennes|09 Ariège|10 Aube|11 Aude|12 Aveyron|13 Bouches-du-Rhône|14 Calvados|15 Cantal|16 Charente|17 Charente-Maritime|18 Cher|19 Corrèze|2A Corse-du-Sud|2B Haute-Corse|21 Côte-d'Or|22 Côtes-d'Armor|23 Creuse|24 Dordogne|25 Doubs|26 Drôme|27 Eure|28 Eure-et-Loir|29 Finistère|30 Gard|31 Haute-Garonne|32 Gers|33 Gironde|34 Hérault|35 Ille-et-Vilaine|36 Indre|37 Indre-et-Loire|38 Isère|39 Jura|40 Landes|41 Loir-et-Cher|42 Loire|43 Haute-Loire|44 Loire-Atlantique|45 Loiret|46 Lot|47 Lot-et-Garonne|48 Lozère|49 Maine-et-Loire|50 Manche|51 Marne|52 Haute-Marne|53 Mayenne|54 Meurthe-et-Moselle|55 Meuse|56 Morbihan|57 Moselle|58 Nièvre|59 Nord|60 Oise|61 Orne|62 Pas-de-Calais|63 Puy-de-Dôme|64 Pyrénées-Atlantiques|65 Hautes-Pyrénées|66 Pyrénées-Orientales|67 Bas-Rhin|68 Haut-Rhin|69 Rhône|70 Haute-Saône|71 Saône-et-Loire|72 Sarthe|73 Savoie|74 Haute-Savoie|75 Paris|76 Seine-Maritime|77 Seine-et-Marne|78 Yvelines|79 Deux-Sèvres|80 Somme|81 Tarn|82 Tarn-et-Garonne|83 Var|84 Vaucluse|85 Vendée|86 Vienne|87 Haute-Vienne|88 Vosges|89 Yonne|90 Territoire de Belfort|91 Essonne|92 Hauts-de-Seine|93 Seine-Saint-Denis|94 Val-de-Marne|95 Val-d'Oise|971 Guadeloupe|972 Martinique|973 Guyane|974 La Réunion|976 Mayotte".split('|');
+DEPS.forEach(function(d){var o=document.createElement('option');o.value=d.split(' ')[0];o.textContent=d.replace(' ',' – ');e('lieuD').appendChild(o)});
+// « Autre (étranger) » (ETR) dans la liste des départements : le pays devient obligatoire.
+function paysFr(){var p=e('lieuP').value.trim();return!p||/^france$/i.test(p)}
+function enFrance(){return paysFr()&&e('lieuD').value!=='ETR'}
+function majLieu(){var v=e('lieuV').value.trim(),p=e('lieuP').value.trim();e('zDep').hidden=!paysFr();
+ e('lieu').value=!v?'':enFrance()?v+(e('lieuD').value?' ('+e('lieuD').value+')':''):v+(p&&!/^france$/i.test(p)?', '+p:'')}
+function lireLieu(t){t=String(t||'').trim();var m=t.match(/^(.*)\s\((\d{2,3}|2A|2B)\)$/i),v=t,d='',p='France';
+ if(m){v=m[1];d=m[2].toUpperCase()}else if(t.indexOf(', ')>0){v=t.slice(0,t.lastIndexOf(', '));p=t.slice(t.lastIndexOf(', ')+2)}
+ e('lieuV').value=v;e('lieuD').value=d||(/^france$/i.test(p)?'':'ETR');e('lieuP').value=p;majLieu()}
+(function(){var o=document.createElement('option');o.value='ETR';o.textContent='Autre (étranger)';e('lieuD').appendChild(o)})();
+e('lieuD').addEventListener('change',function(){if(this.value==='ETR'&&/^france$/i.test(e('lieuP').value.trim())){e('lieuP').value='';e('lieuP').focus()}});
+['lieuV','lieuD','lieuP'].forEach(function(k){e(k).addEventListener('input',majLieu);e(k).addEventListener('change',majLieu)});
+EQUIPES.forEach(function(q){var l=document.createElement('label');l.className='ch';l.dataset.q=q[0];l.innerHTML='<input type="checkbox" value="'+q[0]+'"><span><b>'+q[1]+'</b></span>';e('equipes').appendChild(l)});
+var etape=1;
+function etapes(){var f=val('f');if(f==='non')return[1,6];if(f==='adherent')return[1,2,3,6];return[1,2,'lic',3,4,5,6]}
+function equipesCochees(){return[].map.call(document.querySelectorAll('#equipes input:checked'),function(x){return x.value})}
+function remplirAbsences(){var deja={};(window.absencesDeja||[]).forEach(function(v){deja[v]=1});window.absencesDeja=null;[].forEach.call(document.querySelectorAll('#absences input:checked'),function(x){deja[x.value]=1});
+ var vus={},z=e('absences');z.innerHTML='';
+ equipesCochees().forEach(function(q){LIEN[q].forEach(function(c){if(vus[c])return;vus[c]=1;var C=COMPET[c];
+  var t=document.createElement('div');t.className='sec';t.textContent=C[0];z.appendChild(t);
+  if(C[2]){var n=document.createElement('p');n.className='note';n.textContent=C[2];z.appendChild(n)}
+  C[1].forEach(function(d){(d[1]?[' · matin',' · après-midi']:['']).forEach(function(m){var v=c+'|'+d[0]+m;
+   var l=document.createElement('label');l.className='d';l.innerHTML='<input type="checkbox" value="'+v+'"'+(deja[v]?' checked':'')+'><span>'+d[0]+m+'</span><span class="abs">Je serai absent</span>';z.appendChild(l)})})})});}
+function recap(){var f=val('f'),N={adherent:'Adhérent',licence:'Licencié à Bruz',ailleurs:'Adhérent, licencié ailleurs',non:'Ne se réinscrit pas'};
+ var PRIX={adherent:30,licence:44,ailleurs:50},l=[];
+ if(f!=='non'){var base=PRIX[f],anniv=val('a')==='oui';l.push(['Total à payer',anniv?base+' € + 10 € = '+(base+10)+' €':base+' €','total'])}
+ l.push(['Réinscription',N[f]]);
+ if(f!=='non'){l.push(['Nom',e('prenom').value+' '+e('nom').value]);l.push(['Né le',e('naiss').value.split('-').reverse().join('/')]);l.push(['Sexe',val('sx')==='F'?'Femme':'Homme']);
+  if(f!=='adherent'){l.push(['Lieu de naissance',e('lieu').value||'—']);l.push(['Licence',lic8(e('lic').value)||'—'])}
+  if(f==='ailleurs')l.push(['Club de licence',e('club').value||'—']);
+  l.push(['Téléphone',e('tel').value]);l.push(['E-mail',e('mail').value]);l.push(['Adresse',e('adr').value]);l.push(['Code postal',e('cp').value]);l.push(['Ville',e('ville').value]);
+  l.push(['Anniversaires',val('a')==='oui'?'Oui':'Non']);
+  if(f!=='adherent'){var q=equipesCochees().map(function(x){return EQUIPES.filter(function(y){return y[0]===x})[0][1]});l.push(['Équipes',q.join(', ')||'Aucune']);
+   l.push(['Absences',document.querySelectorAll('#absences input:checked').length+' date(s)'])}}
+ e('rdv').hidden=f==='non';e('rdvFin').hidden=f==='non';e('rec').innerHTML='';l.forEach(function(x){var d=document.createElement('div');if(x[2])d.className=x[2];d.innerHTML='<span>'+x[0]+'</span><b></b>';d.querySelector('b').textContent=x[1];e('rec').appendChild(d)})}
+// La Coupe de France Féminine n'est proposée qu'aux femmes.
+function majEquipes(){var fem=val('sx')==='F',l=document.querySelector('#equipes [data-q="cdffem"]');if(!l)return;l.hidden=!fem;if(!fem)l.querySelector('input').checked=false}
+function afficher(){majEquipes();var liste=etapes(),i=liste.indexOf(etape);
+ document.querySelectorAll('section').forEach(function(s){s.hidden=s.dataset.e!==String(etape)});
+ e('prog').innerHTML=liste.map(function(x,k){return '<i'+(k<=i?' class="on"':'')+'></i>'}).join('');
+ e('et').textContent='Étape '+(i+1)+' sur '+liste.length;
+ var f=val('f');e('zClub').hidden=f!=='ailleurs';e('licNote').hidden=f!=='licence';
+ // Les équipes vétéran : seulement si 60 ans ou plus au 1er janvier 2027 (date de naissance de l'étape 2).
+ var n=e('naiss').value,veteran=!!n&&n<=(SAISON-60)+'-01-01';
+ ['champvet','coupevet','rempvet'].forEach(function(q){var l=document.querySelector('#equipes label[data-q="'+q+'"]');l.hidden=!veteran;if(!veteran)l.querySelector('input').checked=false});
+ if(etape===5)remplirAbsences(); if(etape===6)recap();
+ e('retour').style.visibility=i===0?'hidden':'visible';
+ e('suivant').textContent=etape===6?'Envoyer mes réponses':'Suivant ›';e('suivant').className=etape===6?'v':'p';
+ // Étape 2 : « Suivant » reste grisé tant que le membre n'a pas confirmé avoir vérifié ses informations.
+ e('suivant').disabled=etape===2&&!e('exact').checked;
+ e('msg').textContent='';window.scrollTo(0,0)}
+function verifier(){var f=val('f');
+ if(etape===1&&!f)return'Choisissez une réponse.';
+ if(etape===2){if(!e('nom').value.trim()||!e('prenom').value.trim())return'Indiquez votre nom et votre prénom.';if(!e('naiss').value)return'Indiquez votre date de naissance.';if(!val('sx'))return'Indiquez si vous êtes un homme ou une femme.';
+  // Tout est obligatoire sauf l'e-mail ; téléphone français (10 chiffres, ou +33) ; e-mail vérifié s'il est rempli.
+  var tel=e('tel').value.replace(/[\s.\-]/g,'');
+  if(!tel)return'Indiquez votre numéro de téléphone.';
+  if(!/^(0[1-9]\d{8}|\+33[1-9]\d{8})$/.test(tel))return'Le numéro de téléphone doit avoir 10 chiffres, par exemple 06 12 34 56 78.';
+  if(!e('adr').value.trim())return'Indiquez votre adresse.';
+  if(!/^\d{5}$/.test(e('cp').value.replace(/\s/g,'')))return'Le code postal doit avoir 5 chiffres, par exemple 35170.';
+  if(!e('ville').value.trim())return'Indiquez votre ville.';
+  var mail=e('mail').value.trim();
+  if(mail&&!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(mail))return'L’adresse e-mail n’est pas valide, par exemple : prenom.nom@gmail.com. Laissez la case vide si vous n’en avez pas.';
+}
+ if(etape==='lic'&&!e('lieuV').value.trim())return'Indiquez votre ville de naissance : la fédération le demande.';
+ if(etape==='lic'&&enFrance()&&!e('lieuD').value)return'Choisissez votre département de naissance.';
+ if(etape==='lic'&&!enFrance()&&paysFr())return'Indiquez votre pays de naissance.';
+ if(etape==='lic'&&f==='ailleurs'&&!e('club').value.trim())return'Indiquez le nom de votre club de licence.';
+ if(etape===3&&!val('a'))return'Choisissez Oui ou Non.';return''}
+e('suivant').onclick=function(){var m=verifier();if(m){e('msg').textContent=m;return}
+ if(etape===6){envoyer();return}
+ var l=etapes();etape=l[l.indexOf(etape)+1];afficher()};
+e('retour').onclick=function(){var l=etapes();etape=l[Math.max(0,l.indexOf(etape)-1)];afficher()};
+document.querySelectorAll('input[name="f"]').forEach(function(x){x.onchange=afficher});
+e('exact').onchange=function(){if(etape===2)e('suivant').disabled=!this.checked};
+// ----- Le vrai questionnaire : la fiche du membre (lien personnel) et l'envoi des réponses -----
+var SAISON=2027,JETON=new URLSearchParams(location.search).get('c')||'',base=window.supabase.createClient(SUPABASE_URL,SUPABASE_CLE);
+function probleme(t){e('charge').hidden=true;e('probleme').hidden=false;e('probleme').textContent=t}
+function cocher(nom,v){var x=document.querySelector('input[name="'+nom+'"][value="'+v+'"]');if(x)x.checked=true}
+async function demarrer(){
+ if(JETON.length<20)return probleme('Ce lien est incomplet. Recopiez-le en entier depuis le message reçu, ou contactez le club.');
+ var r;try{r=await base.rpc('sondage_lire',{p_jeton:JETON})}catch(x){return probleme('Connexion impossible. Vérifiez votre connexion à Internet et réessayez.')}
+ if(r.error)return probleme('Connexion impossible. Vérifiez votre connexion à Internet et réessayez.');
+ if(!r.data)return probleme('Ce lien n’est pas reconnu. Recopiez-le en entier depuis le message reçu, ou contactez le club.');
+ var d=r.data,m=d.membre||{},rep=d.reponses||null;SAISON=d.saison;
+ document.title=d.club.nom+' · Inscription '+SAISON;
+ e('entete').textContent=d.club.nom.toUpperCase()+' · SAISON '+SAISON;e('titre').textContent='Bonjour '+(m.prenom||'')+' '+(m.nom||'');
+ e('nomClub').textContent=d.club.nom;[].forEach.call(document.querySelectorAll('.an'),function(x){x.textContent=SAISON});
+ if(d.club.logo){e('logo').src=d.club.logo;e('logo').alt=d.club.nom;e('logo').hidden=false}
+ e('nom').value=m.nom||'';e('prenom').value=m.prenom||'';e('naiss').value=m.date_naissance||'';e('lic').value=lic8(m.licence);lireLieu(m.lieu_naissance);if(m.sexe)cocher('sx',m.sexe);
+ e('club').value=m.licence_club||'';e('tel').value=m.telephone||'';e('mail').value=m.email||'';e('adr').value=m.adresse||'';e('cp').value=m.code_postal||'';e('ville').value=m.ville||'';
+ if(rep){ // Il a déjà répondu : on reprend ses réponses.
+  cocher('f',rep.formule);cocher('a',rep.anniversaires?'oui':'non');var c=rep.coordonnees||{};
+  ['nom','prenom','naiss','lic','club','tel','mail','adr','cp','ville'].forEach(function(k){if(c[k]!==undefined&&c[k]!==null)e(k).value=c[k]});
+  if(c.sexe)cocher('sx',c.sexe);
+  if(c.lieuV!==undefined){e('lieuV').value=c.lieuV||'';e('lieuD').value=c.lieuD||'';e('lieuP').value=c.lieuP||'France';majLieu()}else if(c.lieu)lireLieu(c.lieu);
+  (rep.equipes||[]).forEach(function(q){var x=document.querySelector('#equipes input[value="'+q+'"]');if(x)x.checked=true});
+  window.absencesDeja=rep.absences||[];
+  e('dejaRepondu').hidden=false;e('dejaRepondu').textContent='Vous avez déjà répondu le '+new Date(d.recu_le).toLocaleDateString('fr-FR',{day:'numeric',month:'long'})+'. Vous pouvez modifier vos réponses et les renvoyer.';
+ }
+ e('charge').hidden=true;e('tout').hidden=false;
+ if(d.valide_le)return afficherValide(d);
+ afficher();
+}
+// Inscription validée au club (paiement noté) : le lien ne modifie plus rien, il montre ce qui a été retenu.
+function afficherValide(d){var rep=d.reponses||{},S=SondageEquipes,N={adherent:'Adhérent',licence:'Licencié au club',ailleurs:'Adhérent, licencié ailleurs',non:'Ne se réinscrit pas'};
+ document.querySelectorAll('section').forEach(function(s){s.hidden=s.dataset.e!=='valide'});
+ e('pied').hidden=true;e('prog').innerHTML='';e('et').textContent='';e('msg').textContent='';
+ e('valideTexte').textContent='Votre inscription '+SAISON+' a été validée au club le '+new Date(d.valide_le+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long'})+'. Pour tout changement d’équipe ou d’absence, adressez-vous au club.';
+ var l=[];if(rep.formule)l.push(['Réinscription',N[rep.formule]||rep.formule]);
+ if(S.joueEnEquipe(rep.formule)){l.push(['Équipes',(rep.equipes||[]).map(S.nomEquipe).join(', ')||'Aucune']);
+  l.push(['Absences',(rep.absences||[]).length?(rep.absences||[]).map(S.absenceLisible).join('\n'):'Aucune'])}
+ e('valideRec').innerHTML='';l.forEach(function(x){var v=document.createElement('div');v.innerHTML='<span>'+x[0]+'</span><b style="white-space:pre-line"></b>';v.querySelector('b').textContent=x[1];e('valideRec').appendChild(v)});
+ window.scrollTo(0,0)}
+async function envoyer(){
+ var f=val('f'),rep={formule:f,anniversaires:f==='non'?null:val('a')==='oui',
+  coordonnees:f==='non'?null:{nom:e('nom').value.trim(),prenom:e('prenom').value.trim(),naiss:e('naiss').value,sexe:val('sx')||null,tel:e('tel').value.trim(),mail:e('mail').value.trim(),adr:e('adr').value.trim(),cp:e('cp').value.replace(/\s/g,''),ville:e('ville').value.trim(),
+   lic:f==='adherent'?null:lic8(e('lic').value),lieu:f==='adherent'?null:e('lieu').value.trim(),lieuV:f==='adherent'?null:e('lieuV').value.trim(),lieuD:f==='adherent'||!enFrance()?null:e('lieuD').value,lieuP:f==='adherent'?null:e('lieuP').value.trim()||'France',club:f==='ailleurs'?e('club').value.trim():null},
+  equipes:(f==='licence'||f==='ailleurs')?equipesCochees():[],
+  absences:(f==='licence'||f==='ailleurs')?[].map.call(document.querySelectorAll('#absences input:checked'),function(x){return x.value}):[]};
+ e('suivant').disabled=true;e('suivant').textContent='Envoi…';
+ var r;try{r=await base.rpc('sondage_repondre',{p_jeton:JETON,p_reponses:rep})}catch(x){r={error:x}}
+ e('suivant').disabled=false;
+ // Refusé : peut-être l'inscription vient-elle d'être validée au club entre-temps.
+ if(!r.error&&r.data===false){var l2;try{l2=await base.rpc('sondage_lire',{p_jeton:JETON})}catch(x){l2=null}if(l2&&l2.data&&l2.data.valide_le)return afficherValide(l2.data)}
+ if(r.error||r.data!==true){e('suivant').textContent='Envoyer mes réponses';e('msg').textContent='L’envoi n’a pas abouti. Vérifiez votre connexion à Internet et réessayez.';return}
+ document.querySelectorAll('section').forEach(function(s){s.hidden=s.dataset.e!=='fin'});e('pied').hidden=true;e('prog').innerHTML='';e('et').textContent='';
+ if(f==='non')e('finTitre').textContent='Merci de nous avoir répondu. Bonne continuation !';window.scrollTo(0,0);
+}
+demarrer();
+</script></body></html>
